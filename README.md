@@ -108,14 +108,12 @@ git clone https://github.com/priyakhilari7-coder/nimma-guru.git
 
 ## 👩‍💻 Developer
 
-### Priya Khilari
-Student – KLE Institute of Technology
+### Harsha P
+Student – The Oxford College of Engineering
 
 GitHub:
-https://github.com/priyakhilari7-coder
+https://github.com/Harsha-P-12
 
-LinkedIn:
-https://www.linkedin.com/in/priya-khilari-b9a477381
 
 ---
 
