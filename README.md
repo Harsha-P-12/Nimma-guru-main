@@ -84,7 +84,7 @@ Student → Post Thank You Note → Guru Ranking Updates Automatically
 1. Clone Repository
 
 ```bash
-git clone https://github.com/priyakhilari7-coder/nimma-guru.git
+git clone https://github.com/Harsha-P-12/nimma-guru.git
 ```
 
 2. Open in Android Studio
